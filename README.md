@@ -25,8 +25,8 @@ A Git-inspired version control web app for Markdown documents, with branching, r
 `JavaScript` `React` `Express` `PostgreSQL` `Prisma` `Supabase`
  
 <p align="center">
-  <img src="varient-signin.png" alt="Varient sign-in page with a branch and merge illustration" width="49%" />
-  <img src="varient-projects.png" alt="Varient projects dashboard with the Catch clipboard" width="49%" />
+  <img src="assets/varient-signin.png" alt="Varient sign-in page with a branch and merge illustration" width="49%" />
+  <img src="assets/varient-projects.png" alt="Varient projects dashboard with the Catch clipboard" width="49%" />
 </p>
  
 ### [Order Book Engine](https://github.com/VedKat13/Order_Book_Engine)
@@ -81,15 +81,12 @@ A desktop GUI that parses raw ext2 disk images and lets you inspect superblocks,
  
 ---
  
-## 📊 GitHub Stats
+## 🧩 LeetCode Stats
  
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vedkat13&theme=tokyonight" alt="GitHub stats" width="47%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vedkat13&theme=tokyonight" alt="Repositories per language" width="47%" />
-</p>
- 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=vedkat13&theme=tokyonight" alt="GitHub contribution streak" width="95%" />
+  <a href="https://leetcode.com/u/vedantkatruwar/">
+    <img src="https://leetcard.jacoblin.cool/vedantkatruwar?theme=dark&ext=heatmap" alt="LeetCode stats and activity heatmap" width="70%" />
+  </a>
 </p>
  
 ---
