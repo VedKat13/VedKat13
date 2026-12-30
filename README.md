@@ -25,8 +25,8 @@ A Git-inspired version control web app for Markdown documents, with branching, r
 `JavaScript` `React` `Express` `PostgreSQL` `Prisma` `Supabase`
  
 <p align="center">
-  <img src="assets/varient-signin.png" alt="Varient sign-in page with a branch and merge illustration" width="49%" />
-  <img src="assets/varient-projects.png" alt="Varient projects dashboard with the Catch clipboard" width="49%" />
+  <img src="varient-signin.png" alt="Varient sign-in page with a branch and merge illustration" width="49%" />
+  <img src="varient-projects.png" alt="Varient projects dashboard with the Catch clipboard" width="49%" />
 </p>
  
 ### [Order Book Engine](https://github.com/VedKat13/Order_Book_Engine)
