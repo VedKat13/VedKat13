@@ -84,9 +84,7 @@ A desktop GUI that parses raw ext2 disk images and lets you inspect superblocks,
 ## 🧩 LeetCode Stats
  
 <p align="center">
-  <a href="https://leetcode.com/u/Vedant_Katruwar/">
-    <img src="https://leetcard.jacoblin.cool/vedantkatruwar?theme=dark&ext=heatmap" alt="LeetCode stats and activity heatmap" width="70%" />
-  </a>
+  <a href="https://leetcode.com/u/Vedant_Katruwar/"><img src="https://leetcard.jacoblin.cool/Vedant_Katruwar?theme=dark&ext=heatmap" alt="LeetCode stats and activity heatmap" width="70%" /></a>
 </p>
  
 ---
@@ -94,20 +92,12 @@ A desktop GUI that parses raw ext2 disk images and lets you inspect superblocks,
 ## 🌐 Connect With Me
  
 <p align="center">
-  <a href="https://codepen.io/vedant-katruwar" target="_blank">
-    <img src="https://img.shields.io/badge/CodePen-%23131417.svg?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen" />
-  </a>
+  <a href="https://codepen.io/vedant-katruwar" target="_blank"><img src="https://img.shields.io/badge/CodePen-%23131417.svg?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen" /></a>
   &nbsp;
-  <a href="https://www.behance.net/vedantkatruwar" target="_blank">
-    <img src="https://img.shields.io/badge/Behance-%23191919.svg?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" />
-  </a>
+  <a href="https://www.behance.net/vedantkatruwar" target="_blank"><img src="https://img.shields.io/badge/Behance-%23191919.svg?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" /></a>
   &nbsp;
-  <a href="https://leetcode.com/vedantkatruwar" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-%23000000.svg?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
-  </a>
+  <a href="https://leetcode.com/u/Vedant_Katruwar/" target="_blank"><img src="https://img.shields.io/badge/LeetCode-%23000000.svg?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
   &nbsp;
-  <a href="https://auth.geeksforgeeks.org/user/ukvedaxti8/" target="_blank">
-    <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" />
-  </a>
+  <a href="https://auth.geeksforgeeks.org/user/ukvedaxti8/" target="_blank"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
 </p>
  
