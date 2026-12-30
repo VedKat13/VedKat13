@@ -84,7 +84,7 @@ A desktop GUI that parses raw ext2 disk images and lets you inspect superblocks,
 ## 🧩 LeetCode Stats
  
 <p align="center">
-  <a href="https://leetcode.com/u/vedantkatruwar/">
+  <a href="https://leetcode.com/u/Vedant_Katruwar/">
     <img src="https://leetcard.jacoblin.cool/vedantkatruwar?theme=dark&ext=heatmap" alt="LeetCode stats and activity heatmap" width="70%" />
   </a>
 </p>
